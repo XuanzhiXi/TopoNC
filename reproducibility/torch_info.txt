@@ -1,0 +1,8 @@
+Python: 3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]
+PyTorch: 2.8.0+cu128
+PyTorch CUDA: 12.8
+CUDA available: True
+cuDNN: 91002
+GPU count: 1
+GPU 0: NVIDIA vGPU-32GB
+PyG: 2.7.0

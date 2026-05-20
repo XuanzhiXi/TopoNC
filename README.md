@@ -5,6 +5,12 @@
   <strong>Topology-Aware Neural Collapse for Generalized Category Discovery on Graphs</strong>
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.20309418">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20309418.svg" alt="DOI">
+  </a>
+</p>
+
 ## Abstract
 
 ![TopoNC framework](./assets/framework.png)
@@ -201,6 +207,8 @@ Training scripts keep the top three test records ranked by `All` accuracy.
 ## Citation
 
 Please cite our paper if you find this repository useful:
+
+The archived code release is available at https://doi.org/10.5281/zenodo.20309418.
 
 ```bibtex
 @inproceedings{toponc2026,

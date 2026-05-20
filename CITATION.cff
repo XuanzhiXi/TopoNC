@@ -17,6 +17,8 @@ authors:
   - family-names: "Shao"
     given-names: "Junming"
 repository-code: "https://github.com/XuanzhiXi/TopoNC"
+doi: "10.5281/zenodo.20309418"
+url: "https://doi.org/10.5281/zenodo.20309418"
 license: "MIT"
 version: "v1.0.0"
 date-released: "2026-05-20"
